@@ -1,0 +1,3 @@
+environment      = "uat"
+primary_region   = "Central India"
+secondary_region = "East US"
